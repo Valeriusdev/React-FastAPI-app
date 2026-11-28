@@ -3,7 +3,7 @@ const ErrorMessage = ({ message, onDismiss }) => {
 
   return (
     <div role="alert" className="mt-4 bg-red-100 text-red-700 px-4 py-2 rounded flex items-center gap-3">
-      <span>{message}</span>
+      <span className="font-medium">{message}</span>
       <button
         type="button"
         onClick={onDismiss}
