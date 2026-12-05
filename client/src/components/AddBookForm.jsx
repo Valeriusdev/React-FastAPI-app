@@ -76,7 +76,7 @@ const AddBookForm = ({ addBook }) => {
       </form>
       <div role="status">
         {showSuccess && (
-          <p className="mt-2 text-xs text-green-600">Book added!</p>
+          <p className="mt-2 text-sm text-green-600">Book added!</p>
         )}
       </div>
     </div>
