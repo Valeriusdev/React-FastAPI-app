@@ -42,7 +42,7 @@ const AddBookForm = ({ addBook }) => {
           type="text"
           value={bookTitle}
           onChange={(e) => setBookTitle(e.target.value)}
-          placeholder="Enter book title *"
+          placeholder="Enter book title"
           required
           maxLength={200}
           disabled={isSubmitting}
